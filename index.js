@@ -23,7 +23,7 @@ app.use(express.static('display'));
 app.use(express.static('update'));
 app.use(express.urlencoded({ extended: true }));
 
-let dynamicOGImageURL = 'https://e1.pxfuel.com/desktop-wallpaper/390/793/desktop-wallpaper-instagram-insta-logo.jpg';
+let dynamicOGImageURL = 'DefaultOG/TapToSeePost.jpg';
 
 app.use(bodyParser.json());
 
