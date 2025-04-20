@@ -23,7 +23,7 @@ app.use(express.static('display'));
 app.use(express.static('update'));
 app.use(express.urlencoded({ extended: true }));
 
-let dynamicOGImageURL = 'DefaultOG/TapToSeePost.jpg';
+let dynamicOGImageURL = 'https://i.ibb.co/gZmdxcrH/Screenshot-2025-04-20-21-02-51-993-com-facebook-orca-edit.jpg';
 
 app.use(bodyParser.json());
 
